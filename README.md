@@ -28,5 +28,5 @@ Aplikasi Kasir berbasis web sederhana. Dibuat menggunakan framework **CodeIgnite
 ---
 
 ```bash
-git clone https://github.com/yurikofarhan/ukom-kasir-ci4.git
+git clone https://github.com/yurikofarhan/kasir-ci4.git
 ```
